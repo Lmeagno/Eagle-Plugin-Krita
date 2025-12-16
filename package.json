@@ -1,0 +1,10 @@
+{
+  "name": "kra-preview",
+  "version": "1.0.0",
+  "description": "Eagle plugin to display thumbnails for Krita .kra files",
+  "main": "manifest.json",
+  "dependencies": {
+    "adm-zip": "^0.5.10"
+  }
+}
+

@@ -1,0 +1,24 @@
+{
+    "id": "bf552d30-2b2b-424d-bcb8-418fd1d7753a",
+    "version": "1.0.0",
+    "platform": "all",
+    "arch": "all",
+    "name": "KRA Preview",
+    "logo": "/logo.png",
+    "keywords": [
+        "kra",
+        "krita"
+    ],
+    "devTools": false,
+    "preview": {
+        "kra": {
+            "thumbnail": {
+                "path": "thumbnail/kra.js",
+                "size": 400
+            },
+            "viewer": {
+                "path": "viewer/kra.html"
+            }
+        }
+    }
+}
